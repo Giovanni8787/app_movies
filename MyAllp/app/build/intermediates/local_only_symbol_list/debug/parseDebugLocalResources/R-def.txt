@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable filme1
+drawable filme2
+drawable filme3
+drawable filme4
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id Barra_Pesquisa
+id Filme_1
+id Filme_2
+id Filme_3
+id Filme_4
+id Sinopse_1
+id Sinopse_2
+id Sinopse_3
+id Sinopse_4
+id main
+id titulo_filme
+layout activity_main
+layout activity_segunda_tela
+layout activity_segundatela2
+layout sinopse
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.MyAllp
+style Theme.MyAllp
+xml backup_rules
+xml data_extraction_rules
